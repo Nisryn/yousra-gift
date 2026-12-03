@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Her special day is coming</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1: countdown -->
+<main class="page" id="p1">
+  <div class="wrap">
+    <header class="top">
+      <span class="brand">Pour ma sœur.</span>
+      <span class="datepill" id="datepill">08 DÉCEMBRE 2026</span>
+    </header>
+
+    <section class="hero">
+      <div class="copy">
+        <p class="eyebrow">LE COMPTE À REBOURS AVANT LES 22 ANS DE MA PERSONNE PRÉFÉRÉE</p>
+        <h1 class="cd-title" id="cd-title">Le grand jour <em>approche.</em></h1>
+        <p class="cd-sub">Un petit compte à rebours pour celle qui illumine mon monde chaque jour un peu plus.</p>
+        <p class="eyebrow small">QUE LA MAGIE DE SON ANNIVERSAIRE COMMENCE DANS</p>
+
+        <div class="units">
+          <div class="unit"><b id="cd-d">00</b><span>jours</span></div>
+          <div class="unit"><b id="cd-h">00</b><span>heures</span></div>
+          <div class="unit"><b id="cd-m">00</b><span>minutes</span></div>
+          <div class="unit"><b id="cd-s">00</b><span>secondes</span></div>
+        </div>
+
+        <button class="btn" id="open-gift">Une petite surprise t'attend <span aria-hidden="true">&rarr;</span></button>
+      </div>
+
+      <div class="art" id="art">
+        <div class="arch">
+          <span id="arch-mo">DÉCEMBRE</span>
+          <b id="arch-day">08</b>
+          <span id="arch-wd">MARDI</span>
+        </div>
+        <p class="script">un jour qui mérite d'être célébré</p>
+        <!-- Les fleurs sont dessinées ici par script.js -->
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Créé avec amour, pour ma meilleure amie pour toujours.</span>
+      <span>01 / UN PEU D'IMPATIENCE</span>
+    </footer>
+  </div>
+</main>
+
+<!-- PAGE 2: gift box + flowers -->
+<main class="page hidden" id="p2">
+  <canvas id="bloom"></canvas>
+
+  <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+    <div class="gbody"></div>
+    <div class="glid"><div class="bow"><i></i><i></i><b></b></div></div>
+  </div>
+ <p class="hint" id="hint">Appuie sur le cadeau</p>
+</main>
+
+<!-- PAGE 3: the long scrolling page (photos, song, letter, cards, wishes) -->
+<main class="page hidden" id="p3">
+  <div class="lp">
+    <header class="top">
+      <span class="brand">Pour ma sœur.</span>
+      <span class="datepill">YUYU &middot; 22</span>
+    </header>
+
+    <section class="hero2 rv">
+      <div class="copy">
+        <p class="eyebrow">UN PETIT MONDE RIEN QUE POUR TOI</p>
+        <h2 class="h-big">Ma sœur,<br><em>mon petit bonheur.</em></h2>
+        <p class="cd-sub">Des photos qu’on garde, des mots qu’on pense,<br> et beaucoup d’amour entre les deux.</p>
+        <p class="script" style="margin-top:22px">descends doucement, il y a encore plein de choses &darr;</p>
+      </div>
+      <div class="collage" id="collage">
+        <figure class="pola c1"><div class="ph"></div></figure>
+        <figure class="pola c2"><div class="ph"></div></figure>
+        <figure class="pola c3"><div class="ph"></div></figure>
+        <figure class="pola c4"><div class="ph"></div></figure>
+        <p class="script cap">Fais défiler, c’est ton jour </p>
+      </div>
+    </section>
+
+    <section class="song rv">
+      <div class="song-card">
+        <div class="player" id="player">
+          <p class="eyebrow light">NOTRE CHANSON</p>
+          <div class="pl-title" id="song-title">Notre chanson</div>
+          <div class="pl-artist" id="song-artist">celle qui me fait penser à toi</div>
+          <div class="pl-bar"><i></i></div>
+          <div class="pl-ctrl"><span>&#9198;</span><span class="pp">&#9654;</span><span>&#9197;</span></div>
+        </div>
+        <div class="vinyl"><div class="disc"><span></span></div></div>
+      </div>
+    </section>
+
+    <section class="hbd rv">
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section class="mem rv">
+      <div class="mp">
+        <p class="script mp-t">mes petits morceaux de bonheur</p>
+        <figure class="pola m1"><div class="ph"></div></figure>
+        <figure class="pola m2"><div class="ph"></div></figure>
+        <figure class="pola m3"><div class="ph"></div></figure>
+      </div>
+      <article class="note">
+        <span class="tape"></span>
+        <h3>Ma Soeur,</h3>
+        <p>Aujourd’hui tu as 22 ans, et je voulais te dire à quel point tu m’inspires. Tu es drôle, courageuse, et tu rends tout plus doux autour de toi.</p>
+        <p>Merci d’être là, toujours, dans les bons moments comme dans les plus difficiles.</p>
+        <p>Je te souhaite une année pleine de lumière, de rires et de rêves qui se réalisent.</p>
+        <p class="sign">Avec tout mon amour,<br>joyeux anniversaire &hearts;</p>
+      </article>
+    </section>
+
+    <section class="strs rv">
+      <p class="script red">Clique sur chaque carte pour découvrir un petit mot &hearts;</p>
+      <svg class="line" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,8 Q125,38 250,8 T500,8 T750,8 T1000,8" stroke="#c0393a" stroke-width="2.5" fill="none"/></svg>
+      <div class="hang" id="hang"></div>
+    </section>
+
+    <section class="wishes rv">
+      <h2 class="h-mid">8 petits vœux<br><em>pour le 8 décembre.</em></h2>
+      <div class="wgrid" id="wgrid"></div>
+    </section>
+
+    <section class="final rv">
+      <div class="art2" id="art2"></div>
+      <div class="final-copy">
+        <h2 class="h-mid">Pour toi, <em>toujours.</em></h2>
+        <p class="cd-sub">Quoi qu’il arrive, je serai là. Cette page est petite, mon amour pour toi est immense.</p>
+        <p class="script" style="margin:14px 0 20px">joyeux anniversaire, Yuyouti</p>
+        <button class="btn" id="to-cake">Souffle tes bougies &rarr;</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Fait avec amour, pour ma sœur.</span>
+      <span>02 / UN PETIT PEU DE MOI</span>
+    </footer>
+  </div>
+</main>
+
+<!-- PAGE 4: birthday cake, blow out the candles -->
+<main class="page hidden" id="p4">
+  <!-- COMPTE À REBOURS D'ANNIVERSAIRE -->
+  <div class="birthday-countdown" id="birthday-countdown">
+    <div class="countdown-glow"></div>
+    <p class="countdown-eyebrow">UN PETIT MOMENT RIEN QUE POUR TOI</p>
+    <h2>Fais un vœu, Yuyu ♡</h2>
+    <div class="count-number" id="count-number">10</div>
+    <p class="countdown-text">Ton moment magique approche...</p>
+    <div class="countdown-stars">✦ &nbsp; ✧ &nbsp; ✦</div>
+  </div>
+
+  <div id="r-art"></div>
+
+  <div class="c-wrap">
+    <h2 class="c-title" id="c-title">Souffle tes bougies</h2>
+    <div class="cake" id="cake">
+      <div class="t1"></div><div class="t2"></div><div class="plate"></div>
+      <div class="nums">
+        <div class="numc n1">2<i class="flame"></i></div>
+        <div class="numc n2">2<i class="flame"></i></div>
+      </div>
+    </div>
+
+    <p class="c-hint" id="c-hint">Souffle sur ton téléphone</p>
+    <button class="btn c-blow" id="c-blow">Ou appuie ici pour souffler</button>
+    <p class="c-final" id="c-final"></p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
