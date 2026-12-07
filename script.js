@@ -13,10 +13,10 @@
   function target() {
   var n = new Date();
   var y = n.getFullYear();
-  var t = new Date(y, BIRTH_MONTH, BIRTH_DAY, 22, 0, 0);
+  var t = new Date(y, BIRTH_MONTH, BIRTH_DAY);
 
   if (n >= t) {
-    t = new Date(y + 1, BIRTH_MONTH, BIRTH_DAY, 22, 0, 0);
+    t = new Date(y + 1, BIRTH_MONTH, BIRTH_DAY);
   }
 
   return t;
